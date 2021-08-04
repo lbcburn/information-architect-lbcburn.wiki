@@ -1,2 +1,2 @@
-#we've got a page
-here is a page!
+# we've got a page!
+here is the page.
